@@ -23,8 +23,22 @@ ALMANAC_DIR = os.path.join(HERE, "almanacs")
 
 
 def almanac_path(name):
-    """Full path of an almanac file shipped in ./almanacs (e.g. 'almmops.txt')."""
-    return os.path.join(ALMANAC_DIR, name)
+    """Full path of an almanac file (e.g. 'almmops.txt').
+
+    Looks in ./almanacs first. If that folder is missing (GitHub's web upload cannot
+    unzip), it unpacks any almanacs*.zip found next to this file, then looks again."""
+    path = os.path.join(ALMANAC_DIR, name)
+    if os.path.exists(path):
+        return path
+    import glob, zipfile
+    for z in sorted(glob.glob(os.path.join(HERE, "almanacs*.zip"))):
+        with zipfile.ZipFile(z) as zf:
+            for member in zf.namelist():
+                if member.startswith("almanacs/") and member.endswith(".txt"):
+                    zf.extract(member, HERE)
+        if os.path.exists(path):
+            return path
+    raise FileNotFoundError(f"{name} not found: put the 'almanacs' folder or almanacs.zip next to gbas_engine.py")
 
 MU = 3.986005e14          # WGS-84 GM (ICD-GPS-200)
 OMEGA_E = 7.2921151467e-5  # Earth rotation rate
