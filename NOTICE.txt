@@ -1,0 +1,13 @@
+The almanac files in this folder are taken unchanged from MAAST
+(Matlab Algorithm Availability Simulation Tool), Stanford GPS Laboratory,
+https://github.com/stanford-gps-lab/maast
+
+  Copyright (c) 2020 The board of trustees of the Leland Stanford Junior University.
+  All rights reserved. This script file may be distributed and used freely,
+  provided this copyright notice is always kept with it.
+
+almmops.txt       RTCA DO-229 standard 24-satellite GPS almanac (week 703)
+alm_gps_ed259.txt EUROCAE ED-259 reference GPS-24 almanac
+alm_gal_ed259.txt EUROCAE ED-259 reference Galileo-24 almanac
+almbeidou24.txt   24-satellite BeiDou MEO almanac
+alm01jan2020.txt  GPS broadcast almanac, 1 January 2020 (31 satellites)

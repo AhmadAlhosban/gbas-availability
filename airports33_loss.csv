@@ -1,0 +1,133 @@
+airport,icao,set,pattern,n,kmin,k05,k50
+Newark,KEWR,GPS+Galileo,cluster,15.0,3,5,8.0
+Houston,KIAH,GPS+Galileo,cluster,16.0,4,5,8.0
+San Francisco,KSFO,GPS+Galileo,cluster,16.0,3,5,8.0
+Frankfurt,EDDF,GPS+Galileo,cluster,16.0,3,5,8.0
+Bremen,EDDW,GPS+Galileo,cluster,16.0,3,6,8.0
+Zurich,LSZH,GPS+Galileo,cluster,16.0,3,5,8.0
+Malaga,LEMG,GPS+Galileo,cluster,15.0,3,5,8.0
+Tokyo Haneda,RJTT,GPS+Galileo,cluster,15.0,3,5,8.0
+Sydney,YSSY,GPS+Galileo,cluster,16.0,3,5,8.0
+Rio de Janeiro,SBGL,GPS+Galileo,cluster,16.0,4,6,9.0
+Tenerife North,GCXO,GPS+Galileo,cluster,16.0,3,6,8.0
+Atlanta,KATL,GPS+Galileo,cluster,16.0,3,5,8.0
+Dubai,OMDB,GPS+Galileo,cluster,16.0,4,6,9.0
+Dallas/Fort Worth,KDFW,GPS+Galileo,cluster,15.0,3,5,8.0
+Chicago O'Hare,KORD,GPS+Galileo,cluster,15.0,3,5,8.0
+London Heathrow,EGLL,GPS+Galileo,cluster,16.0,3,6,8.0
+Istanbul,LTFM,GPS+Galileo,cluster,15.0,3,5,8.0
+Denver,KDEN,GPS+Galileo,cluster,15.0,3,5,8.0
+Los Angeles,KLAX,GPS+Galileo,cluster,16.0,3,5,8.0
+Paris CDG,LFPG,GPS+Galileo,cluster,16.0,3,5,8.0
+Amsterdam,EHAM,GPS+Galileo,cluster,16.0,3,6,8.0
+Delhi,VIDP,GPS+Galileo,cluster,16.0,3,5,8.0
+Singapore,WSSS,GPS+Galileo,cluster,17.0,5,7,10.0
+Hong Kong,VHHH,GPS+Galileo,cluster,16.0,4,6,9.0
+Bangkok,VTBS,GPS+Galileo,cluster,17.0,5,7,9.0
+Doha,OTHH,GPS+Galileo,cluster,16.0,4,6,9.0
+Jeddah,OEJN,GPS+Galileo,cluster,16.0,4,6,9.0
+Amman,OJAI,GPS+Galileo,cluster,16.0,3,5,8.0
+Johannesburg,FAOR,GPS+Galileo,cluster,16.0,4,6,8.0
+Sao Paulo,SBGR,GPS+Galileo,cluster,16.0,4,6,9.0
+Mexico City,MMMX,GPS+Galileo,cluster,16.0,4,6,9.0
+Bogota,SKBO,GPS+Galileo,cluster,18.0,4,7,10.0
+Keflavik,BIKF,GPS+Galileo,cluster,18.0,3,6,9.0
+Newark,KEWR,GPS+Galileo,worst,15.0,2,3,4.0
+Houston,KIAH,GPS+Galileo,worst,16.0,2,3,4.0
+San Francisco,KSFO,GPS+Galileo,worst,16.0,2,3,4.0
+Frankfurt,EDDF,GPS+Galileo,worst,16.0,2,3,4.0
+Bremen,EDDW,GPS+Galileo,worst,16.0,2,3,4.0
+Zurich,LSZH,GPS+Galileo,worst,16.0,2,3,4.0
+Malaga,LEMG,GPS+Galileo,worst,15.0,2,3,4.0
+Tokyo Haneda,RJTT,GPS+Galileo,worst,15.0,2,3,4.0
+Sydney,YSSY,GPS+Galileo,worst,16.0,2,3,4.0
+Rio de Janeiro,SBGL,GPS+Galileo,worst,16.0,2,3,4.0
+Tenerife North,GCXO,GPS+Galileo,worst,16.0,2,3,4.0
+Atlanta,KATL,GPS+Galileo,worst,16.0,2,3,4.0
+Dubai,OMDB,GPS+Galileo,worst,16.0,2,3,4.0
+Dallas/Fort Worth,KDFW,GPS+Galileo,worst,15.0,2,3,4.0
+Chicago O'Hare,KORD,GPS+Galileo,worst,15.0,2,3,4.0
+London Heathrow,EGLL,GPS+Galileo,worst,16.0,2,3,4.0
+Istanbul,LTFM,GPS+Galileo,worst,15.0,2,3,4.0
+Denver,KDEN,GPS+Galileo,worst,15.0,2,3,4.0
+Los Angeles,KLAX,GPS+Galileo,worst,16.0,2,3,4.0
+Paris CDG,LFPG,GPS+Galileo,worst,16.0,2,3,4.0
+Amsterdam,EHAM,GPS+Galileo,worst,16.0,2,3,4.0
+Delhi,VIDP,GPS+Galileo,worst,16.0,2,3,4.0
+Singapore,WSSS,GPS+Galileo,worst,17.0,2,3,4.0
+Hong Kong,VHHH,GPS+Galileo,worst,16.0,3,3,4.0
+Bangkok,VTBS,GPS+Galileo,worst,17.0,2,3,4.0
+Doha,OTHH,GPS+Galileo,worst,16.0,2,3,4.0
+Jeddah,OEJN,GPS+Galileo,worst,16.0,2,3,4.0
+Amman,OJAI,GPS+Galileo,worst,16.0,2,3,4.0
+Johannesburg,FAOR,GPS+Galileo,worst,16.0,2,3,4.0
+Sao Paulo,SBGR,GPS+Galileo,worst,16.0,2,3,4.0
+Mexico City,MMMX,GPS+Galileo,worst,16.0,2,3,4.0
+Bogota,SKBO,GPS+Galileo,worst,18.0,2,3,4.0
+Keflavik,BIKF,GPS+Galileo,worst,18.0,2,3,4.0
+Newark,KEWR,GPS+Galileo+BDS,cluster,23.0,7,10,12.0
+Houston,KIAH,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+San Francisco,KSFO,GPS+Galileo+BDS,cluster,23.0,8,10,13.0
+Frankfurt,EDDF,GPS+Galileo+BDS,cluster,24.0,7,10,13.0
+Bremen,EDDW,GPS+Galileo+BDS,cluster,25.0,7,10,13.0
+Zurich,LSZH,GPS+Galileo+BDS,cluster,24.0,7,10,13.0
+Malaga,LEMG,GPS+Galileo+BDS,cluster,23.0,7,10,12.0
+Tokyo Haneda,RJTT,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Sydney,YSSY,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Rio de Janeiro,SBGL,GPS+Galileo+BDS,cluster,24.0,8,11,14.0
+Tenerife North,GCXO,GPS+Galileo+BDS,cluster,23.0,8,10,13.0
+Atlanta,KATL,GPS+Galileo+BDS,cluster,23.0,8,10,13.0
+Dubai,OMDB,GPS+Galileo+BDS,cluster,24.0,8,11,13.0
+Dallas/Fort Worth,KDFW,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Chicago O'Hare,KORD,GPS+Galileo+BDS,cluster,23.0,6,10,12.0
+London Heathrow,EGLL,GPS+Galileo+BDS,cluster,24.0,7,10,13.0
+Istanbul,LTFM,GPS+Galileo+BDS,cluster,23.0,7,10,12.0
+Denver,KDEN,GPS+Galileo+BDS,cluster,23.0,7,10,12.0
+Los Angeles,KLAX,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Paris CDG,LFPG,GPS+Galileo+BDS,cluster,24.0,6,10,13.0
+Amsterdam,EHAM,GPS+Galileo+BDS,cluster,24.0,7,10,13.0
+Delhi,VIDP,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Singapore,WSSS,GPS+Galileo+BDS,cluster,26.0,9,12,15.0
+Hong Kong,VHHH,GPS+Galileo+BDS,cluster,24.0,7,11,14.0
+Bangkok,VTBS,GPS+Galileo+BDS,cluster,25.0,9,12,15.0
+Doha,OTHH,GPS+Galileo+BDS,cluster,24.0,8,10,13.0
+Jeddah,OEJN,GPS+Galileo+BDS,cluster,24.0,7,11,14.0
+Amman,OJAI,GPS+Galileo+BDS,cluster,23.0,7,10,13.0
+Johannesburg,FAOR,GPS+Galileo+BDS,cluster,24.0,8,10,13.0
+Sao Paulo,SBGR,GPS+Galileo+BDS,cluster,24.0,7,11,13.0
+Mexico City,MMMX,GPS+Galileo+BDS,cluster,24.0,8,11,14.0
+Bogota,SKBO,GPS+Galileo+BDS,cluster,26.0,10,12,15.0
+Keflavik,BIKF,GPS+Galileo+BDS,cluster,26.0,7,11,15.0
+Newark,KEWR,GPS+Galileo+BDS,worst,23.0,4,5,6.0
+Houston,KIAH,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+San Francisco,KSFO,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Frankfurt,EDDF,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Bremen,EDDW,GPS+Galileo+BDS,worst,25.0,4,5,7.0
+Zurich,LSZH,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Malaga,LEMG,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Tokyo Haneda,RJTT,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Sydney,YSSY,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Rio de Janeiro,SBGL,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Tenerife North,GCXO,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Atlanta,KATL,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Dubai,OMDB,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Dallas/Fort Worth,KDFW,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Chicago O'Hare,KORD,GPS+Galileo+BDS,worst,23.0,4,5,6.0
+London Heathrow,EGLL,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Istanbul,LTFM,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Denver,KDEN,GPS+Galileo+BDS,worst,23.0,3,5,7.0
+Los Angeles,KLAX,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Paris CDG,LFPG,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Amsterdam,EHAM,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Delhi,VIDP,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Singapore,WSSS,GPS+Galileo+BDS,worst,26.0,4,5,7.0
+Hong Kong,VHHH,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Bangkok,VTBS,GPS+Galileo+BDS,worst,25.0,4,5,7.0
+Doha,OTHH,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Jeddah,OEJN,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Amman,OJAI,GPS+Galileo+BDS,worst,23.0,4,5,7.0
+Johannesburg,FAOR,GPS+Galileo+BDS,worst,24.0,5,5,7.0
+Sao Paulo,SBGR,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Mexico City,MMMX,GPS+Galileo+BDS,worst,24.0,4,5,7.0
+Bogota,SKBO,GPS+Galileo+BDS,worst,26.0,4,5,7.0
+Keflavik,BIKF,GPS+Galileo+BDS,worst,26.0,4,5,7.0

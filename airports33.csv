@@ -1,0 +1,298 @@
+airport,icao,group,set,model,minval,a3.3,a5.3,a10
+Newark,KEWR,Documented GBAS site,GPS-31,SF-100,4.7,88.11805555555556,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS-31,SF-100,5.3,77.5,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS-31,SF-100,5.0,80.71527777777777,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS-31,SF-100,4.6,83.57638888888889,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS-31,SF-100,4.3,89.60416666666667,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS-31,SF-100,4.7,81.78472222222223,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS-31,SF-100,4.3,77.92361111111111,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS-31,SF-100,4.9,82.22222222222223,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS-31,SF-100,5.3,85.43055555555556,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS-31,SF-100,5.5,77.61805555555556,99.58333333333333,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS-31,SF-100,5.0,74.90972222222223,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS-31,SF-100,5.2,81.53472222222223,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS-31,SF-100,4.2,88.22222222222223,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS-31,SF-100,5.0,79.20833333333333,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS-31,SF-100,6.2,89.58333333333333,99.36111111111111,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS-31,SF-100,4.2,88.11111111111111,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS-31,SF-100,4.5,86.44444444444444,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS-31,SF-100,5.7,78.90277777777777,98.43055555555556,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS-31,SF-100,4.9,84.78472222222223,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS-31,SF-100,4.1,83.25694444444444,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS-31,SF-100,4.2,88.25694444444444,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS-31,SF-100,4.5,77.09027777777777,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS-31,SF-100,3.6,95.89583333333333,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS-31,SF-100,4.9,76.74305555555556,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS-31,SF-100,4.6,80.25,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS-31,SF-100,4.7,86.57638888888889,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS-31,SF-100,6.2,71.69444444444444,98.54166666666667,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS-31,SF-100,5.0,80.88194444444444,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS-31,SF-100,4.5,77.27777777777777,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS-31,SF-100,5.8,76.03472222222223,99.13888888888889,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS-31,SF-100,5.9,77.64583333333333,99.625,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS-31,SF-100,4.1,87.36805555555556,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS-31,SF-100,9.0,76.77777777777777,98.07638888888889,100.0
+Newark,KEWR,Documented GBAS site,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS-31,Dfree-600,3.0,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS-31,Dfree-600,3.0,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS-31,Dfree-600,2.7,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS-31,Dfree-600,2.6,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS-31,Dfree-600,2.7,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS-31,Dfree-600,2.5,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS-31,Dfree-600,3.1,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS-31,Dfree-600,3.4,99.88194444444444,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS-31,Dfree-600,3.1,100.0,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS-31,Dfree-600,2.6,100.0,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS-31,Dfree-600,3.7,99.4375,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS-31,Dfree-600,2.5,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS-31,Dfree-600,2.7,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS-31,Dfree-600,3.3,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS-31,Dfree-600,3.0,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS-31,Dfree-600,2.5,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS-31,Dfree-600,2.5,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS-31,Dfree-600,2.6,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS-31,Dfree-600,2.1,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS-31,Dfree-600,3.0,100.0,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS-31,Dfree-600,2.6,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS-31,Dfree-600,3.7,98.9375,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS-31,Dfree-600,2.9,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS-31,Dfree-600,2.7,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS-31,Dfree-600,3.6,99.44444444444444,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS-31,Dfree-600,3.5,99.76388888888889,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS-31,Dfree-600,2.4,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS-31,Dfree-600,5.3,98.22916666666667,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS-31,Ifree-600,7.1,8.972222222222221,95.61805555555556,100.0
+Houston,KIAH,Documented GBAS site,GPS-31,Ifree-600,7.1,11.527777777777779,90.27083333333333,100.0
+San Francisco,KSFO,Documented GBAS site,GPS-31,Ifree-600,7.3,11.645833333333334,91.15972222222223,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS-31,Ifree-600,6.5,18.041666666666668,95.375,100.0
+Bremen,EDDW,Documented GBAS site,GPS-31,Ifree-600,6.2,21.72222222222222,98.97222222222223,100.0
+Zurich,LSZH,Documented GBAS site,GPS-31,Ifree-600,6.6,15.777777777777779,92.875,100.0
+Malaga,LEMG,Documented GBAS site,GPS-31,Ifree-600,6.1,10.152777777777779,91.71527777777777,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS-31,Ifree-600,7.0,10.38888888888889,91.45138888888889,100.0
+Sydney,YSSY,Documented GBAS site,GPS-31,Ifree-600,7.6,7.652777777777778,94.43055555555556,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS-31,Ifree-600,8.2,6.256944444444445,91.36805555555556,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS-31,Ifree-600,6.9,8.270833333333334,90.58333333333333,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS-31,Ifree-600,7.4,5.861111111111111,92.32638888888889,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS-31,Ifree-600,6.4,6.902777777777778,97.66666666666667,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS-31,Ifree-600,6.8,12.916666666666666,91.68055555555556,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS-31,Ifree-600,8.9,10.04861111111111,95.95833333333333,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS-31,Ifree-600,6.0,19.256944444444443,95.22222222222223,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS-31,Ifree-600,6.5,14.041666666666666,95.25694444444444,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS-31,Ifree-600,8.0,12.20138888888889,90.09027777777777,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS-31,Ifree-600,7.3,10.694444444444445,91.22916666666667,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS-31,Ifree-600,5.9,17.569444444444443,94.28472222222223,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS-31,Ifree-600,6.1,23.22222222222222,96.32638888888889,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS-31,Ifree-600,6.4,8.11111111111111,90.59722222222223,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS-31,Ifree-600,5.1,3.8194444444444446,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS-31,Ifree-600,7.2,8.416666666666666,92.89583333333333,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS-31,Ifree-600,6.2,8.743055555555555,95.01388888888889,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS-31,Ifree-600,7.1,6.368055555555555,95.50694444444444,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS-31,Ifree-600,8.9,12.11111111111111,88.35416666666667,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS-31,Ifree-600,7.0,11.506944444444445,94.22916666666667,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS-31,Ifree-600,6.6,6.75,92.20138888888889,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS-31,Ifree-600,8.7,6.125,86.40277777777777,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS-31,Ifree-600,8.5,11.159722222222221,88.26388888888889,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS-31,Ifree-600,5.9,2.173611111111111,97.40277777777777,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS-31,Ifree-600,12.9,4.583333333333333,89.02777777777777,98.95138888888889
+Newark,KEWR,Documented GBAS site,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo,SF-100,2.6,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo,SF-100,2.8,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo,SF-100,2.8,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo,SF-100,3.3,100.0,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo,SF-100,2.7,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo,SF-100,2.8,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo,SF-100,2.7,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo,SF-100,3.2,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo,SF-100,2.8,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo,SF-100,3.2,100.0,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo,SF-100,3.0,100.0,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo,SF-100,3.2,100.0,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo,SF-100,3.1,100.0,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo,SF-100,2.9,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo,SF-100,3.4,99.99305555555556,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo,Dfree-600,1.6,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo,Dfree-600,2.0,100.0,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.9,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.9,100.0,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.9,100.0,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.9,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.8,100.0,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.9,100.0,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo,Dfree-600,1.7,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo,Dfree-600,2.0,100.0,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS+Galileo,Ifree-600,4.2,83.08333333333333,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo,Ifree-600,4.3,78.09722222222223,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo,Ifree-600,4.3,79.79166666666667,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo,Ifree-600,3.8,95.28472222222223,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo,Ifree-600,4.4,97.69444444444444,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo,Ifree-600,4.2,93.17361111111111,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo,Ifree-600,4.4,83.54166666666667,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo,Ifree-600,4.1,84.375,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo,Ifree-600,4.3,79.51388888888889,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo,Ifree-600,4.4,64.72916666666667,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo,Ifree-600,4.7,75.36111111111111,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,80.77083333333333,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,73.71527777777777,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.2,80.79166666666667,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,86.45138888888889,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.0,96.1875,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.3,83.42361111111111,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.1,83.01388888888889,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.3,79.20138888888889,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.0,93.30555555555556,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,97.39583333333333,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,77.88194444444444,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.0,93.93055555555556,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.5,66.26388888888889,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.2,82.86805555555556,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,68.51388888888889,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.5,66.46527777777777,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.5,76.35416666666667,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.2,72.29166666666667,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,64.28472222222223,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.4,74.15277777777777,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.0,92.10416666666667,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo,Ifree-600,4.9,74.59027777777777,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.0,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo+BDS,SF-100,1.9,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.0,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.5,100.0,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,1.9,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.1,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.0,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,1.9,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.0,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.1,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.2,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.3,100.0,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.1,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo+BDS,SF-100,2.4,100.0,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.5,100.0,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.3,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.2,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo+BDS,Dfree-600,1.4,100.0,100.0,100.0
+Newark,KEWR,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Houston,KIAH,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+San Francisco,KSFO,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Frankfurt,EDDF,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.0,100.0,100.0,100.0
+Bremen,EDDW,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,2.8,100.0,100.0,100.0
+Zurich,LSZH,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,2.9,100.0,100.0,100.0
+Malaga,LEMG,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+Tokyo Haneda,RJTT,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Sydney,YSSY,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Rio de Janeiro,SBGL,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.6,99.9375,100.0,100.0
+Tenerife North,GCXO,Documented GBAS site,GPS+Galileo+BDS,Ifree-600,3.5,99.89583333333333,100.0,100.0
+Atlanta,KATL,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.5,99.89583333333333,100.0,100.0
+Dubai,OMDB,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.4,99.97916666666667,100.0,100.0
+Dallas/Fort Worth,KDFW,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+Chicago O'Hare,KORD,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+London Heathrow,EGLL,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,2.8,100.0,100.0,100.0
+Istanbul,LTFM,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Denver,KDEN,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.1,100.0,100.0,100.0
+Los Angeles,KLAX,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.1,100.0,100.0,100.0
+Paris CDG,LFPG,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.0,100.0,100.0,100.0
+Amsterdam,EHAM,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,2.8,100.0,100.0,100.0
+Delhi,VIDP,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Singapore,WSSS,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,2.9,100.0,100.0,100.0
+Hong Kong,VHHH,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.4,99.99305555555556,100.0,100.0
+Bangkok,VTBS,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,2.9,100.0,100.0,100.0
+Doha,OTHH,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.4,99.89583333333333,100.0,100.0
+Jeddah,OEJN,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+Amman,OJAI,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Johannesburg,FAOR,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.2,100.0,100.0,100.0
+Sao Paulo,SBGR,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+Mexico City,MMMX,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.3,100.0,100.0,100.0
+Bogota,SKBO,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,2.9,100.0,100.0,100.0
+Keflavik,BIKF,Major hub without documented GBAS,GPS+Galileo+BDS,Ifree-600,3.4,99.99305555555556,100.0,100.0
