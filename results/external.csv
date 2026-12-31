@@ -1,0 +1,7 @@
+set,model,avail_VAL10
+GPS-24,SF-100,100.0
+GPS-24,Dfree-600,100.0
+Galileo-24,SF-100,100.0
+Galileo-24,Dfree-600,100.0
+GPS+Galileo,SF-100,100.0
+GPS+Galileo,Dfree-600,100.0
